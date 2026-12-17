@@ -8,6 +8,9 @@ This repository builds a matching synthetic test set with known truth, measures 
 fails, adds an independent fitter that catches those failures, and solves the diffraction part, for which the
 kit gives no reference.
 
+- 2-page summary: https://docs.google.com/document/d/1J_SV4Ekfy0LJh0B12FYXyERnKuMLRAVLQA8ry6W9lLs/edit?usp=sharing
+- Video (about 1 minute): https://drive.google.com/file/d/1WpLVSeuqgoNkPaj1ezMKXXRzv-tqF8CN/view?usp=sharing (also in `video/`)
+
 ## Results on 120 synthetic CTF cases and 60 synthetic diffraction cases (truth known)
 
 | Part | Method | Score |
