@@ -1,0 +1,7 @@
+data
+synthetic/ctf/
+synthetic/diffraction/
+tts
+work/
+__pycache__/
+.ipynb_checkpoints/
